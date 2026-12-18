@@ -1,0 +1,18 @@
+# justinclicks.com
+
+> Independent technical studio specializing in fast website development, hands-off website maintenance plans, workflow automation, and post-AI technical rescue.
+
+## Overview
+- **Brand:** justinclicks.com
+- **Website:** https://justinclicks.com
+- **Email:** info@justinclicks.com
+- **WhatsApp:** +91 79727 89646 (WhatsApp preferred)
+- **Service Area:** Pune, Maharashtra, India (and remote worldwide)
+- **Pricing Model:** Custom flat quotes (connect via WhatsApp or email for pricing)
+- **Security Standard:** Zero-Password Safety — we never ask for master passwords and work via temporary collaborator access or screen-share.
+
+## Core Services
+- [Website Development](https://justinclicks.com/development.html): Mobile-first business websites (up to 5 pages), website redesigns, speed/Core Web Vitals optimization, and fast static HTML / GitHub Pages or clean WordPress builds.
+- [Website Maintenance & Care Plans](https://justinclicks.com/maintenance.html): Essential and Growth monthly/weekly care plans (updates, automated off-site backups, uptime monitoring, SSL checks, minor edits) plus one-time quick fixes for broken forms, layout bugs, and DNS/SSL errors.
+- [Workflow Automation & AI-App Rescue](https://justinclicks.com/automation.html): Lead-to-invoice automation connecting website forms and WhatsApp inquiries to Google Sheets, CRMs, Zoho Invoice, Razorpay, and Stripe. Technical rescue for AI-built apps (Cursor, Lovable, Bolt, Replit) stuck on authentication, APIs, webhooks, or production deployment.
+- [Contact & Custom Quotes](https://justinclicks.com/contact.html): Direct inquiry form that pre-fills WhatsApp messages to +91 79727 89646, plus email contact at info@justinclicks.com.
