@@ -1,18 +1,23 @@
-# justinclicks.com
+# JustInClicks.com
 
-> Independent technical studio specializing in fast website development, hands-off website maintenance plans, workflow automation, and post-AI technical rescue.
+> Pune-based remote technical studio helping businesses build and maintain websites, automate workflows, and fix AI-built applications.
 
-## Overview
-- **Brand:** justinclicks.com
-- **Website:** https://justinclicks.com
+## Business facts
+- **Business name:** JustInClicks.com
+- **Website:** https://justinclicks.com/
+- **Location and service area:** Pune, Maharashtra, India; remote service across India and worldwide.
 - **Email:** info@justinclicks.com
-- **WhatsApp:** +91 79727 89646 (WhatsApp preferred)
-- **Service Area:** Pune, Maharashtra, India (and remote worldwide)
-- **Pricing Model:** Custom flat quotes (connect via WhatsApp or email for pricing)
-- **Security Standard:** Zero-Password Safety — we never ask for master passwords and work via temporary collaborator access or screen-share.
+- **WhatsApp:** +91 79727 89646
+- **Pricing:** Custom quotes based on project scope; request a quote before work begins.
+- **Working approach:** Zero-Password Safety. The studio does not ask for master passwords and uses temporary collaborator access or screen-share when access is needed.
 
-## Core Services
-- [Website Development](https://justinclicks.com/development.html): Mobile-first business websites (up to 5 pages), website redesigns, speed/Core Web Vitals optimization, and fast static HTML / GitHub Pages or clean WordPress builds.
-- [Website Maintenance & Care Plans](https://justinclicks.com/maintenance.html): Essential and Growth monthly/weekly care plans (updates, automated off-site backups, uptime monitoring, SSL checks, minor edits) plus one-time quick fixes for broken forms, layout bugs, and DNS/SSL errors.
-- [Workflow Automation & AI-App Rescue](https://justinclicks.com/automation.html): Lead-to-invoice automation connecting website forms and WhatsApp inquiries to Google Sheets, CRMs, Zoho Invoice, Razorpay, and Stripe. Technical rescue for AI-built apps (Cursor, Lovable, Bolt, Replit) stuck on authentication, APIs, webhooks, or production deployment.
-- [Contact & Custom Quotes](https://justinclicks.com/contact.html): Direct inquiry form that pre-fills WhatsApp messages to +91 79727 89646, plus email contact at info@justinclicks.com.
+## Services
+- [Website development and redesign](https://justinclicks.com/development.html): Mobile-first business websites up to five pages, website redesigns, image/script and Core Web Vitals optimization, redirects, search-indexing checks, and basic on-page SEO. Projects can use static HTML or WordPress.
+- [Website maintenance and care](https://justinclicks.com/maintenance.html): Essential and Growth care plans covering scheduled updates, off-site backups, uptime and SSL monitoring, recovery support, minor edits, and form/link checks. One-time fixes are also available.
+- [Workflow automation and AI-app technical rescue](https://justinclicks.com/automation.html): Connect website and WhatsApp leads with Google Sheets or CRMs, automated replies and bookings, and tools including Zoho Invoice, Razorpay, and Stripe. Troubleshooting includes authentication, APIs, webhooks, payments, and deployment for AI-built apps.
+- [Contact and custom quotes](https://justinclicks.com/contact.html): Send project details through the inquiry form, email, or WhatsApp.
+
+## Quick answers
+- **Where is JustInClicks based?** Pune, Maharashtra, India. The studio works remotely across India and worldwide.
+- **Does JustInClicks guarantee search rankings?** No. Website projects can include basic on-page SEO setup, but no search ranking is guaranteed.
+- **How do I get pricing?** Share your website or project requirements through the contact page for a scoped custom quote.

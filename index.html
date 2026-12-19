@@ -3,8 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>JustInClicks.com — Website Development, Maintenance &amp; Automation</title>
-  <meta name="description" content="Technical Studio specializing in fast website development, hands-off maintenance plans, workflow automation, and post-AI technical rescue." />
+  <title>Web Development, Care &amp; Automation in Pune | JustInClicks</title>
+  <meta name="description" content="JustInClicks helps businesses in Pune and across India with fast websites, website care, workflow automation, and AI-app technical fixes." />
+  <link rel="canonical" href="https://justinclicks.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="JustInClicks.com" />
+  <meta property="og:title" content="Web Development, Care &amp; Automation in Pune | JustInClicks" />
+  <meta property="og:description" content="Fast business websites, hands-off website care, workflow automation, and AI-app technical fixes from a Pune-based remote studio." />
+  <meta property="og:url" content="https://justinclicks.com/" />
+  <meta property="og:locale" content="en_IN" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Web Development, Care &amp; Automation in Pune | JustInClicks" />
+  <meta name="twitter:description" content="Fast business websites, hands-off website care, workflow automation, and AI-app technical fixes from a Pune-based remote studio." />
   <script src="https://cdn.tailwindcss.com"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -12,125 +22,55 @@
   <style>
     body { font-family: 'Inter', sans-serif; }
   </style>
-  <!-- Paste this inside the <head> tag of index.html, right before </head> -->
-
-<script type="application/ld+json">
-
-{
-
-  "@context": "https://schema.org",
-
-  "@type": "ProfessionalService",
-
-  "name": "justinclicks.com",
-
-  "url": "https://justinclicks.com",
-
-  "email": "info@justinclicks.com",
-
-  "telephone": "+917972789646",
-
-  "description": "Independent technical studio specializing in fast website development, hands-off website maintenance plans, business workflow automation, and AI-app technical rescue.",
-
-  "areaServed": [
-
-    {
-
-      "@type": "City",
-
-      "name": "Pune"
-
-    },
-
-    {
-
-      "@type": "AdministrativeArea",
-
-      "name": "Maharashtra"
-
-    },
-
-    {
-
-      "@type": "Country",
-
-      "name": "India"
-
-    }
-
-  ],
-
-  "hasOfferCatalog": {
-
-    "@type": "OfferCatalog",
-
-    "name": "Services",
-
-    "itemListElement": [
-
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
       {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Website Development & Redesign"
-
+        "@type": "ProfessionalService",
+        "@id": "https://justinclicks.com/#business",
+        "name": "JustInClicks.com",
+        "url": "https://justinclicks.com/",
+        "email": "info@justinclicks.com",
+        "telephone": "+917972789646",
+        "description": "Pune-based remote technical studio offering business website development, website maintenance, workflow automation, and AI-app technical rescue.",
+        "areaServed": [
+          { "@type": "City", "name": "Pune" },
+          { "@type": "AdministrativeArea", "name": "Maharashtra" },
+          { "@type": "Country", "name": "India" }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Technical Services",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Development and Redesign" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Website Maintenance and Care Plans" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Workflow Automation" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "AI-App and API Technical Rescue" } }
+          ]
         }
-
       },
-
       {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Website Maintenance & Care Plans"
-
-        }
-
+        "@type": "WebSite",
+        "@id": "https://justinclicks.com/#website",
+        "url": "https://justinclicks.com/",
+        "name": "JustInClicks.com",
+        "publisher": { "@id": "https://justinclicks.com/#business" },
+        "inLanguage": "en-IN"
       },
-
       {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "Lead-to-Invoice Workflow Automation"
-
-        }
-
-      },
-
-      {
-
-        "@type": "Offer",
-
-        "itemOffered": {
-
-          "@type": "Service",
-
-          "name": "AI-App & API Technical Rescue"
-
-        }
-
+        "@type": "WebPage",
+        "@id": "https://justinclicks.com/#webpage",
+        "url": "https://justinclicks.com/",
+        "name": "Website Development, Maintenance and Automation in Pune",
+        "description": "Website development, maintenance, workflow automation, and AI-app technical rescue for businesses in Pune and remotely across India.",
+        "isPartOf": { "@id": "https://justinclicks.com/#website" },
+        "about": { "@id": "https://justinclicks.com/#business" },
+        "inLanguage": "en-IN"
       }
-
     ]
-
   }
-
-}
-
-</script>
+  </script>
 </head>
 <body class="bg-slate-50 text-slate-900 min-h-screen flex flex-col">
 
@@ -182,7 +122,7 @@
       <!-- Hero Section -->
       <div class="max-w-3xl">
         <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold border border-indigo-100 mb-5">
-          Remote Technical Studio • India &amp; Worldwide
+          Pune, Maharashtra • Remote Across India &amp; Worldwide
         </span>
         <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
           Fast Website Development, Maintenance &amp; Automation — Built to Stay Online.
@@ -262,6 +202,24 @@
             <p class="mt-1 text-xs text-slate-300 leading-relaxed">Every build or fix includes a simple before/after walkthrough.</p>
           </div>
         </div>
+
+        <section class="mt-14 sm:mt-16" aria-labelledby="home-faq-heading">
+          <h2 id="home-faq-heading" class="text-2xl font-bold tracking-tight text-slate-900">About JustInClicks</h2>
+          <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl p-6 border border-slate-200">
+              <h3 class="font-bold text-slate-900">Where does JustInClicks work?</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">JustInClicks is based in Pune, Maharashtra, and works remotely with businesses across India and worldwide.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200">
+              <h3 class="font-bold text-slate-900">What services are available?</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Services include business website development and redesign, website care, lead-to-invoice automation, and technical help for AI-built apps.</p>
+            </div>
+            <div class="bg-white rounded-2xl p-6 border border-slate-200">
+              <h3 class="font-bold text-slate-900">How do I get a quote?</h3>
+              <p class="mt-2 text-sm text-slate-600 leading-relaxed">Share your website or project details by <a href="contact.html" class="font-semibold text-indigo-600 hover:underline">email or WhatsApp</a>. You’ll receive a scoped custom quote before work begins.</p>
+            </div>
+          </div>
+        </section>
       </div>
     </div>
   </main>
